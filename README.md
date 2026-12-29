@@ -54,7 +54,7 @@ Changing the canvas size keeps your sketch. If any part extends past the smaller
 - The output frame still has no drag-resize or exact numeric width/height controls; destination profiles are not implemented.
 - Images are out of scope for the first version.
 - Browser clipboard permissions vary by browser and how the file is opened; a manual-copy fallback is included.
-- The canvas and drawing are held in memory. Persistence is not implemented.
+- The canvas and drawing are held in browser memory only. Persistence is not implemented, so reloading the page loses the sketch.
 
 ## Current design and maintenance records
 
@@ -63,4 +63,3 @@ Changing the canvas size keeps your sketch. If any part extends past the smaller
 
 These are the current working documents. Update them in place according to the established development workflow; use Git history and `git diff` for comparisons rather than creating parallel copies.
 
-- browser memory needs to stay
